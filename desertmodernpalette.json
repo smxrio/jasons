@@ -1,0 +1,15 @@
+{
+  "name": "Desert Modern",
+  "colors": {
+    "yellow_gold": "#E8C73E",
+    "warm_gray": "#B2AB99",
+    "dark_olive": "#4C4637",
+    "peach": "#FFC3AC",
+    "coral": "#FC8C78",
+    "terracotta": "#BF5747",
+    "bright_teal": "#00CBBA",
+    "deep_teal": "#00937B",
+    "forest_teal": "#00725D"
+  },
+  "sequence": ["#E8C73E", "#FC8C78", "#00CBBA", "#BF5747", "#00937B", "#B2AB99"]
+}
